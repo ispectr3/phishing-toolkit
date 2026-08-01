@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in - Google Accounts</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Google Sans', Roboto, Arial, sans-serif;
+            background: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .g-container {
+            border: 1px solid #dadce0;
+            border-radius: 8px;
+            padding: 48px 40px 36px;
+            width: 450px;
+            text-align: center;
+        }
+        .g-logo {
+            display: flex;
+            justify-content: center;
+            gap: 2px;
+            font-size: 24px;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+        .g-logo .b { color: #4285f4; }
+        .g-logo .r { color: #ea4335; }
+        .g-logo .y { color: #fbbc05; }
+        .g-logo .g { color: #34a853; }
+        .g-title {
+            font-size: 24px;
+            color: #202124;
+            margin: 16px 0 8px;
+        }
+        .g-subtitle {
+            font-size: 16px;
+            color: #5f6368;
+            margin-bottom: 32px;
+        }
+        .g-input-group {
+            margin-bottom: 24px;
+            text-align: left;
+        }
+        .g-input {
+            width: 100%;
+            padding: 13px 15px;
+            border: 1px solid #dadce0;
+            border-radius: 4px;
+            font-size: 16px;
+            outline: none;
+        }
+        .g-input:focus {
+            border: 2px solid #1a73e8;
+            padding: 12px 14px;
+        }
+        .g-link {
+            color: #1a73e8;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .g-link:hover { text-decoration: underline; }
+        .g-forgot {
+            text-align: left;
+            margin-bottom: 32px;
+        }
+        .g-actions {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .g-btn {
+            background: #1a73e8;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            padding: 10px 24px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            letter-spacing: 0.25px;
+        }
+        .g-btn:hover { background: #1765cc; box-shadow: 0 1px 3px rgba(0,0,0,0.2); }
+    </style>
+</head>
+<body>
+    <div class="g-container">
+        <div class="g-logo">
+            <span class="b">G</span><span class="r">o</span><span class="y">o</span><span class="b">g</span><span class="g">l</span><span class="r">e</span>
+        </div>
+        <h1 class="g-title">Sign in</h1>
+        <p class="g-subtitle">Use your Google Account</p>
+        <form method="POST" action="/">
+            <div class="g-input-group">
+                <input class="g-input" type="text" name="email" placeholder="Email or phone" required>
+            </div>
+            <div class="g-input-group">
+                <input class="g-input" type="password" name="password" placeholder="Enter your password" required>
+            </div>
+            <div class="g-forgot">
+                <a class="g-link" href="#">Forgot email?</a>
+            </div>
+            <div class="g-actions">
+                <a class="g-link" href="#">Create account</a>
+                <button type="submit" class="g-btn">Next</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

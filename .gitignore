@@ -1,0 +1,9 @@
+logs/
+*.log
+*.pem
+*.key
+.DS_Store
+phish
+phish.exe
+.vscode/
+.idea/
